@@ -1,5 +1,3 @@
-/* MANTHAN EA3 — shared stylesheet
-   Edit these shared rules to update the look of every page at once. */
 :root {
   --bg: #0d0917;
   --text: #f8f7fb;
@@ -87,7 +85,7 @@ img { display: block; max-width: 100%; }
 .info-label { margin-top: 6px; font-size: 15px; font-weight: 500; }
 .info-text { font-size: 13px; color: var(--soft); }
 
-/* Selected work: each row controls which card is wider, matching the Webflow layout. */
+/* Selected work */
 .section-label { margin: 132px 0 42px; font-size: 17px; font-weight: 500; }
 .work-list { display: grid; gap: 52px; }
 .work-row { display: grid; gap: clamp(14px, 2.4vw, 28px); align-items: start; }
@@ -214,13 +212,14 @@ img { display: block; max-width: 100%; }
   .info { gap: 26px; margin-top: 32px; }
   .section-label { margin-top: 58px; }
   .work-list { gap: 23px; }
-  .work-row, .row-wide-first, .row-wide-second { grid-template-columns: 1fr 1fr; gap: 12px; }
-  .card-frame { height: clamp(150px, 34vw, 220px); padding: 8px; border-radius: 13px; }
+  /* Mobile: stack selected-work cards in a single column, matching the Webflow reference. */
+  .work-row, .row-wide-first, .row-wide-second { grid-template-columns: 1fr; gap: 22px; }
+  .card-frame { height: auto; aspect-ratio: 1.9 / 1; padding: 8px; border-radius: 13px; }
   .card--inset .card-frame { padding: 8px; }
   .card--portrait .card-frame { padding: 8px 18%; }
-  .card-caption { display: block; margin-top: 8px; }
+  .card-caption { display: flex; justify-content: space-between; align-items: baseline; margin-top: 9px; gap: 8px; }
   .card-title { font-size: 11px; }
-  .card-subtitle { margin-top: 3px; text-align: left; font-size: 9px; }
+  .card-subtitle { margin-top: 0; text-align: right; font-size: 9px; }
   .contact { padding-top: 56px; }
   .project-header { padding-top: 30px; }
   .page-title { font-size: clamp(30px, 7vw, 42px); margin-top: 24px; }
@@ -237,15 +236,12 @@ img { display: block; max-width: 100%; }
   .hero-title { font-size: 34px; }
   .info { gap: 20px; }
   .info-item { min-width: 130px; }
-  .work-row, .row-wide-first, .row-wide-second { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .work-row, .row-wide-first, .row-wide-second { grid-template-columns: 1fr; gap: 20px; }
   .card--portrait .card-frame { padding-inline: 16%; }
   .contact-email { font-size: 21px; }
   .gallery { grid-template-columns: 1fr; }
   .gallery-item .card-frame { height: 190px; }
 }
-
-
-/* Selected-work image refinements — Version 5 */
 .bg-streakup { background: #5a40d9; }
 .bg-audiscope { background: #291e3e; }
 .bg-clarity { background: #3e7bee; }
@@ -278,18 +274,13 @@ img { display: block; max-width: 100%; }
     padding: 8px 6%;
   }
 }
-
-
-/* Version 6 — thumbnail and gallery corner refinements */
-
 /* Homepage cover thumbnails: a consistent radius on the actual artwork. */
 .card--daily-ui .card-frame img,
 .card--rounded-thumb .card-frame img {
   border-radius: 16px;
 }
 
-/* Daily UI detail gallery: rectangular artwork gets rounded corners.
-   The three supplied transparent phone mockups keep their own bezel silhouette. */
+/* Daily UI detail gallery: rectangular artwork gets rounded corners.*/
 .project-page:not(.gallery-rounded) .gallery-item .card-frame img {
   border-radius: 14px;
 }
@@ -309,8 +300,7 @@ img { display: block; max-width: 100%; }
 }
 
 
-/* Version 7 — enforce rounded corners on the four Selected Work cover images.
-   Clip the image itself (not the coloured card frame) for reliable rendering. */
+/* Selected Work cover images use rounded corners on the artwork itself. */
 .card--daily-ui .card-frame > img,
 .card[href="projects/10-minutes.html"] .card-frame > img,
 .card[href="projects/duolingo-funnel-analysis.html"] .card-frame > img,
@@ -321,9 +311,7 @@ img { display: block; max-width: 100%; }
 }
 
 
-/* Version 8 — round the visible artwork itself in Selected Work.
-   The image element now sizes to the contained artwork instead of stretching
-   across the entire frame, so its actual visible corners are rounded. */
+/* Keep contained Selected Work artwork centred while preserving its proportions. */
 .card--daily-ui .card-frame,
 .card[href="projects/10-minutes.html"] .card-frame,
 .card[href="projects/duolingo-funnel-analysis.html"] .card-frame,
