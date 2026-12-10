@@ -1,104 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Manthan Karekar, interface designer and design student based in Mumbai.">
-  <title>Manthan Karekar — Interface Designer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manthan Karekar | Interface Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
-<body class="home-page">
-  <nav class="nav" aria-label="Main navigation">
-    <a href="index.html">home</a><span>/</span><a href="#work">work</a><span>/</span><a href="#socials">socials</a><span>/</span><a href="resume.pdf" target="_blank" rel="noopener noreferrer">resume</a>
-  </nav>
-
-  <main class="container">
-    <section class="hero" aria-labelledby="intro-title">
-      <h1 class="hero-title" id="intro-title">Manthan Karekar is an<br><span class="interface">interface</span><br>designer &amp;<br>a <span class="underline">design</span> student.</h1>
-      <div class="info">
-        <div class="info-item">
-          <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9z"/><path d="M5 13.2V17c0 1.7 3.1 3 7 3s7-1.3 7-3v-3.8l-7 3.8z"/></svg>
-          <p class="info-label">Studying</p><p class="info-text">Design @ Atlas Skilltech University</p>
-        </div>
-        <div class="info-item">
-          <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-          <p class="info-label">Location</p><p class="info-text">Mumbai, IN</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="work" class="work-section" aria-labelledby="work-title">
-      <h2 class="section-label" id="work-title">Selected work</h2>
-      <div class="work-list">
-        <div class="work-row row-wide-first">
-          <a class="card card--full card--daily-ui card--rounded-thumb" href="projects/daily-ui.html">
-            <div class="card-frame bg-purple"><img src="images/10-daily-ui/cover.jpeg" alt="100 Days UI Challenge — Daily UI project" loading="lazy"></div>
-            <div class="card-caption"><p class="card-title">Daily UI</p><p class="card-subtitle">The internet famous Daily UI Challenge</p></div>
-          </a>
-          <a class="card card--portrait card--rounded-thumb" href="projects/posters.html">
-            <div class="card-frame bg-sage"><img src="images/09-typography/cover.jpeg" alt="Can You Read the Brands — typography poster" loading="lazy"></div>
-            <div class="card-caption"><p class="card-title">Posters</p><p class="card-subtitle">Exploration of typography</p></div>
-          </a>
-        </div>
-
-        <div class="work-row row-wide-second">
-          <a class="card card--inset card--rounded-thumb" href="projects/10-minutes.html">
-            <div class="card-frame bg-salmon"><img src="images/08-10-minutes-probe-kit/cover.webp" alt="10 Minutes culture probe kit cover" loading="lazy"></div>
-            <div class="card-caption"><p class="card-title">10 Minutes</p><p class="card-subtitle">Probe Kit for Research Class</p></div>
-          </a>
-          <a class="card card--inset card--rounded-thumb" href="projects/duolingo-funnel-analysis.html">
-            <div class="card-frame bg-sage"><img src="images/07-duolingo-funnel-analysis/cover.webp" alt="Duolingo Map the Funnel project cover" loading="lazy"></div>
-            <div class="card-caption"><p class="card-title">Duolingo Funnel Analysis</p><p class="card-subtitle">Introduction to Digital Systems</p></div>
-          </a>
-        </div>
-
-        <div class="work-row row-wide-first">
-          <a class="card card--full" href="projects/streakup.html">
-            <div class="card-frame bg-streakup"><img src="images/06-streakup/cover.jpeg" alt="StreakUp habit tracker project cover" loading="lazy"></div>
-            <div class="card-caption"><p class="card-title">StreakUp</p><p class="card-subtitle">Habit &amp; consistency tracker platform</p></div>
-          </a>
-          <a class="card card--inset" href="projects/audiscope.html">
-            <div class="card-frame bg-audiscope"><img src="images/05-audiscope/cover.jpeg" alt="Audiscope yearly music recap interface" loading="lazy"></div>
-            <div class="card-caption"><p class="card-title">Audiscope</p><p class="card-subtitle">Yearly music recap experience</p></div>
-          </a>
-        </div>
-
-        <div class="work-row row-wide-first">
-          <a class="card card--full" href="projects/clarity.html">
-            <div class="card-frame bg-clarity"><img src="images/04-clarity/cover.jpeg" alt="Clarity productivity planner interface" loading="lazy"></div>
-            <div class="card-caption"><p class="card-title">Clarity</p><p class="card-subtitle">Productivity statistics planner</p></div>
-          </a>
-          <a class="card card--inset card--poster-design" href="projects/poster-design.html">
-            <div class="card-frame bg-poster-design"><img src="images/03-poster-design/cover.jpeg" alt="Poster Design project cover" loading="lazy"></div>
-            <div class="card-caption"><p class="card-title">Poster Design</p><p class="card-subtitle">Theatre, freestyle &amp; band posters</p></div>
-          </a>
-        </div>
-
-        <div class="work-row row-wide-second">
-          <a class="card card--inset card--infographic" href="projects/infographic-posters.html">
-            <div class="card-frame bg-ochre"><img src="images/02-infographic-posters/cover.jpeg" alt="Infographic posters about Spider-Verse and avocado" loading="lazy"></div>
-            <div class="card-caption"><p class="card-title">Infographic Posters</p><p class="card-subtitle">Turning data into visual stories</p></div>
-          </a>
-          <a class="card card--full card--rounded-thumb" href="projects/bubbl.html">
-            <div class="card-frame bg-bubbl"><img src="images/01-bubbl/cover.jpeg" alt="BUBBL brand guidelines project cover" loading="lazy"></div>
-            <div class="card-caption"><p class="card-title">BUBBL Brand Guidelines</p><p class="card-subtitle">Mini brand identity project</p></div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <footer id="socials" class="contact">
-      <p class="contact-note">Open to internships and freelance projects.</p>
-      <a class="contact-email" href="mailto:madebymanthan@gmail.com">madebymanthan@gmail.com</a>
-      <div class="socials">
-        <a class="social-btn" href="https://www.instagram.com/manthxn.k/" target="_blank" rel="noopener noreferrer"><span class="social-symbol" aria-hidden="true">◎</span>Instagram</a>
-        <a class="social-btn" href="https://www.linkedin.com/in/manthan-karekar-897715346" target="_blank" rel="noopener noreferrer"><span class="social-symbol" aria-hidden="true">in</span>LinkedIn</a>
-        <a class="social-btn" href="resume.pdf" target="_blank" rel="noopener noreferrer"><span class="social-symbol" aria-hidden="true">▤</span>Resume</a>
-      </div>
-    </footer>
-  </main>
+<body>
+<nav class="nav">
+<a href="index.html">home</a>
+<span>/</span>
+<a href="index.html#work">work</a>
+<span>/</span>
+<a href="#socials">socials</a>
+<span>/</span>
+<a href="resume.pdf" target="_blank">resume</a>
+</nav>
+<main class="container">
+<section class="hero">
+<h1 class="hero-title">
+Manthan Karekar is an<br>
+<span class="interface">interface</span><br>
+designer &amp;<br>
+a <span class="underline">design</span> student.
+</h1>
+<div class="info">
+<div class="info-item">
+<svg aria-hidden="true" class="info-icon" viewbox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9z"></path><path d="M5 13.2V17c0 1.7 3.1 3 7 3s7-1.3 7-3v-3.8l-7 3.8z"></path></svg>
+<p class="info-label">Studying</p>
+<p class="info-text">Design @ Atlas Skilltech University</p>
+</div>
+<div class="info-item">
+<svg aria-hidden="true" class="info-icon" viewbox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"></path></svg>
+<p class="info-label">Location</p>
+<p class="info-text">Mumbai, IN</p>
+</div>
+</div>
+</section>
+<section id="work">
+<h2 class="section-label">Selected work</h2>
+<div class="work-list">
+<div class="work-row">
+<a class="card card-daily-ui card-fit" href="projects/daily-ui.html">
+<div class="card-frame bg-purple">
+<img src="images/10-daily-ui/cover.jpeg" alt="100 Days UI Challenge — Daily UI project">
+</div>
+<div class="card-caption">
+<p class="card-title">Daily UI</p>
+<p class="card-subtitle">The internet famous Daily UI Challenge</p>
+</div>
+</a>
+<a class="card card-portrait card-fit" href="projects/posters.html">
+<div class="card-frame bg-sage">
+<img src="images/09-typography/cover.jpeg" alt="Can You Read the Brands — typography poster">
+</div>
+<div class="card-caption">
+<p class="card-title">Posters</p>
+<p class="card-subtitle">Exploration of typography</p>
+</div>
+</a>
+</div>
+<div class="work-row work-row-flipped">
+<a class="card card-inset card-fit" href="projects/10-minutes.html">
+<div class="card-frame bg-salmon">
+<img src="images/08-10-minutes-probe-kit/cover.webp" alt="10 Minutes culture probe kit cover">
+</div>
+<div class="card-caption">
+<p class="card-title">10 Minutes</p>
+<p class="card-subtitle">Probe Kit for Research Class</p>
+</div>
+</a>
+<a class="card card-inset card-fit" href="projects/duolingo-funnel-analysis.html">
+<div class="card-frame bg-sage">
+<img src="images/07-duolingo-funnel-analysis/cover.webp" alt="Duolingo Map the Funnel project cover">
+</div>
+<div class="card-caption">
+<p class="card-title">Duolingo Funnel Analysis</p>
+<p class="card-subtitle">Introduction to Digital Systems</p>
+</div>
+</a>
+</div>
+<div class="work-row">
+<a class="card " href="projects/streakup.html">
+<div class="card-frame bg-streakup">
+<img src="images/06-streakup/cover.jpeg" alt="StreakUp habit tracker project cover">
+</div>
+<div class="card-caption">
+<p class="card-title">StreakUp</p>
+<p class="card-subtitle">Habit &amp; consistency tracker platform</p>
+</div>
+</a>
+<a class="card card-inset card-fit" href="projects/audiscope.html">
+<div class="card-frame bg-audiscope">
+<img src="images/05-audiscope/cover.jpeg" alt="Audiscope yearly music recap interface">
+</div>
+<div class="card-caption">
+<p class="card-title">Audiscope</p>
+<p class="card-subtitle">Yearly music recap experience</p>
+</div>
+</a>
+</div>
+<div class="work-row">
+<a class="card " href="projects/clarity.html">
+<div class="card-frame bg-clarity">
+<img src="images/04-clarity/cover.jpeg" alt="Clarity productivity planner interface">
+</div>
+<div class="card-caption">
+<p class="card-title">Clarity</p>
+<p class="card-subtitle">Productivity statistics planner</p>
+</div>
+</a>
+<a class="card card-inset card-large-image card-fit" href="projects/poster-design.html">
+<div class="card-frame bg-poster-design">
+<img src="images/03-poster-design/cover.jpeg" alt="Poster Design project cover">
+</div>
+<div class="card-caption">
+<p class="card-title">Poster Design</p>
+<p class="card-subtitle">Theatre, freestyle &amp; band posters</p>
+</div>
+</a>
+</div>
+<div class="work-row work-row-flipped">
+<a class="card card-inset card-large-image card-fit" href="projects/infographic-posters.html">
+<div class="card-frame bg-ochre">
+<img src="images/02-infographic-posters/cover.jpeg" alt="Infographic posters about Spider-Verse and avocado">
+</div>
+<div class="card-caption">
+<p class="card-title">Infographic Posters</p>
+<p class="card-subtitle">Turning data into visual stories</p>
+</div>
+</a>
+<a class="card " href="projects/bubbl.html">
+<div class="card-frame bg-bubbl">
+<img src="images/01-bubbl/cover.jpeg" alt="BUBBL brand guidelines project cover">
+</div>
+<div class="card-caption">
+<p class="card-title">BUBBL Brand Guidelines</p>
+<p class="card-subtitle">Mini brand identity project</p>
+</div>
+</a>
+</div>
+</div>
+</section>
+<footer id="socials" class="contact">
+<p class="contact-note">Open to internships and freelance projects.</p>
+<a class="contact-email" href="mailto:madebymanthan@gmail.com">madebymanthan@gmail.com</a>
+<div class="socials">
+<a class="social-btn" href="https://www.instagram.com/manthxn.k/" target="_blank">Instagram</a>
+<a class="social-btn" href="https://www.linkedin.com/in/manthan-karekar-897715346" target="_blank">LinkedIn</a>
+<a class="social-btn" href="resume.pdf" target="_blank">Resume</a>
+</div>
+</footer>
+</main>
 </body>
 </html>
